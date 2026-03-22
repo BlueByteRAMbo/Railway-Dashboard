@@ -1,12 +1,12 @@
 # 🚆 RailCTL — Indian Railways Admin Dashboard
 
-A full-stack Next.js dashboard for tracking Indian Railways data in real time.
+A modern, full-stack Next.js dashboard for tracking Indian Railways data in real time using the `irctc-connect` library.
 
 ## Features
-- **Live Train Status** — Real-time tracking with station progress
-- **PNR Lookup** — Passenger booking & seat details
-- **Train Schedule** — Complete route timetable for any train
-- **Trains Between Stations** — Find all trains on a route by date
+- **Live Train Status** — Real-time tracking and live progress of trains
+- **PNR Lookup** — Passenger booking, coach allocation, and seat details
+- **Train Schedule** — Complete route timetable for any running train
+- **Trains Between Stations** — Find all trains operating on a specific route by date
 
 ## Setup
 
@@ -15,30 +15,18 @@ A full-stack Next.js dashboard for tracking Indian Railways data in real time.
 npm install
 ```
 
-### 2. Configure API key
-Create `.env.local` and add your RapidAPI key:
-```
-RAPIDAPI_KEY=your_rapidapi_key_here
-```
-
-### 3. Subscribe to the API on RapidAPI
-- Go to [rapidapi.com](https://rapidapi.com)
-- Search for **"IRCTC"** or **"Indian Railway"**
-- Subscribe to `irctc1.p.rapidapi.com` (free tier available)
-- Copy your `x-rapidapi-key`
-
-### 4. Run the app
+### 2. Run the application
 ```bash
 npm run dev
 ```
 
-Visit `http://localhost:3000`
+Visit `http://localhost:3000` to view the dashboard.
 
 ## Tech Stack
 - **Next.js 14** (App Router)
-- **RapidAPI** — `irctc1.p.rapidapi.com`
+- **Data Source** — Uses the [`irctc-connect`](https://www.npmjs.com/package/irctc-connect) npm package which aggregates free IRCTC scrape APIs.
 - Custom CSS with CSS variables (no Tailwind, no UI libs)
-- Server-side API routes (key never exposed to client)
+- Server-side API routes
 
 ## API Routes
 | Route | Purpose |
